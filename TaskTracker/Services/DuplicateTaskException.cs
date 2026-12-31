@@ -1,8 +1,8 @@
-﻿using System;
+﻿namespace TaskTracker.Services;
 
-public class Class1
+public class DuplicateTaskException : Exception
 {
-	public Class1()
-	{
-	}
+    public DuplicateTaskException(int id) : base($"A task with ID {id} already exists.")
+    {
+    }
 }

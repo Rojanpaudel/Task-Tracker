@@ -1,8 +1,7 @@
-﻿using System;
+﻿namespace TaskTracker.Logging;
 
-public class Class1
+public interface ILogger
 {
-	public Class1()
-	{
-	}
+    void Info(string message);
+    void Error(string message);
 }

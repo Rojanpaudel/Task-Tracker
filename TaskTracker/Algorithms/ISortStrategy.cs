@@ -1,8 +1,8 @@
-﻿using System;
-
-public class Class1
+﻿using TaskTracker.Models;
+namespace TaskTracker.Algorithms;
+// STRATEGY PATTERN: every way of sorting follows this same contract.
+public interface ISortStrategy
 {
-	public Class1()
-	{
-	}
+    string Name { get; }
+    List<TaskItem> Sort(IEnumerable<TaskItem> tasks);
 }

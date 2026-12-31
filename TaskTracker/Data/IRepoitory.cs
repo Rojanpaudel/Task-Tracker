@@ -1,8 +1,7 @@
-﻿using System;
-
-public class Class1
+﻿namespace TaskTracker.Data;
+// REPOSITORY PATTERN: the rest of the program only knows "load" and "save".
+public interface IRepository<T>
 {
-	public Class1()
-	{
-	}
+    List<T> Load();
+    void Save(IEnumerable<T> items);
 }

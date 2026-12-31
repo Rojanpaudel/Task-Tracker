@@ -1,8 +1,8 @@
-﻿using System;
+﻿namespace TaskTracker.Data;
 
-public class Class1
+public class DataFileException : Exception
 {
-	public Class1()
-	{
-	}
+    public DataFileException(string message, Exception inner) : base(message, inner)
+    {
+    }
 }
